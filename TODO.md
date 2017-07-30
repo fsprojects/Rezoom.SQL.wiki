@@ -11,3 +11,4 @@ Random notes for later. No particular order!
 * Way to indicate "cascade" effects for insert/updates (to be used in IMAGINE clause of CREATE TRIGGER vendor stmts)
 * Plugins
 * Linters (= NULL is always false, DELETE w/o WHERE clause, etc.), ideally via plugins
+* Allow dynamic SQL to be added at runtime (e.g. `select ... where unsafe_inject(@whereClause)`)
