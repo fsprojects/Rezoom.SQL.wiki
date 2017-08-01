@@ -14,3 +14,4 @@ Random notes for later. No particular order!
 * Allow dynamic SQL to be added at runtime (e.g. `select ... where unsafe_inject(@whereClause)`)
 * Make sure ORDER BY 1 doesn't ever mean order by 1st col on backend
 * Make sure we can ORDER BY result column aliases(?)
+* Interpreted in-memory execution (including replicas of of backend functions) for use in testing
